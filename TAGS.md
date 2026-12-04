@@ -139,10 +139,11 @@ Entries can include **one or more** style, medium, artist, or technical modifier
 - `multi-step` _(enables automatic base-prompt cloning across tabs in [`assets/js/collapse.js`](assets/js/collapse.js))_
 - `myanmar`
 - `reptiles`
+- `romania`
 - `scotland`
 - `sri-lanka`
 - `thailand`
 
 ---
 
-**Last Updated:** November 26, 2026
+**Last Updated:** December 3, 2026
