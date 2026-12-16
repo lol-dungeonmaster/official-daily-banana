@@ -198,6 +198,13 @@ function initCollapse(win, doc) {
           }
         }
       });
+
+      // --- 3. Tag Bracketed Segment Headers to Prevent Mid-Tag Line Splits ---
+      codeBlock.querySelectorAll("strong").forEach((strongEl) => {
+        if (/^\[[^\]]{1,40}\]$/.test(strongEl.textContent.trim())) {
+          strongEl.classList.add("segment-tag");
+        }
+      });
     }
 
     const extractCleanText = () => {

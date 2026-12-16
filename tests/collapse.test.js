@@ -160,8 +160,11 @@ describe("collapse.js", () => {
     expect(uiBox).not.toBeNull();
     expect(uiBox.textContent).toContain("bad stuff");
 
-    // Ensure [SETTING] remains
+    // Ensure [SETTING] remains and is tagged as an unbreakable segment header
     expect(neg2.querySelector("code").textContent).toContain("[SETTING]");
+    expect(neg2.querySelector("code strong.segment-tag").textContent).toBe(
+      "[SETTING]",
+    );
   });
 
   it("extracts bare negative prompts (no wrapping P)", () => {

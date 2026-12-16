@@ -332,10 +332,20 @@ pre {
   padding-bottom: 2.0rem; 
 }
 
-.collapsible-code pre, .collapsible-code code, .collapsible-code p {
+.collapsible-code pre, .collapsible-code code {
   white-space: pre-wrap !important;
   word-wrap: break-word !important;
   overflow-wrap: break-word !important;
+}
+
+.collapsible-code p {
+  white-space: pre-line !important;
+  word-wrap: break-word !important;
+  overflow-wrap: break-word !important;
+}
+
+.collapsible-code strong.segment-tag {
+  white-space: nowrap;
 }
 
 .collapsible-code pre {
